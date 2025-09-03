@@ -1,0 +1,2 @@
+# aide-public
+Releases distribution
